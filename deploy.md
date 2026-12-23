@@ -29,7 +29,12 @@ npm run dev
 
 ## SPA 라우팅
 
-`public/_redirects`가 `dist`에 복사되어 새로고침 시에도 `index.html`로 연결됩니다.
+**Wrangler 배포** (`Deploy command: npx wrangler deploy`)를 쓰는 경우  
+`wrangler.jsonc`의 `assets.not_found_handling: single-page-application`이 SPA를 처리합니다.  
+이때 `public/_redirects`의 `/* → /index.html` 규칙은 **넣지 마세요** (Cloudflare API 100324 무한 루프).
+
+**Pages만** (빌드 후 `dist` 업로드, Wrangler deploy 없음)을 쓰는 경우에만  
+`public/_redirects`에 `/*  /index.html  200` 을 사용할 수 있습니다.
 
 ## 배포 전 체크
 
