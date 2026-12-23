@@ -8,7 +8,6 @@ import { EmptyQueue } from './components/EmptyQueue'
 import { FileCard } from './components/FileCard'
 import { PresetSelector } from './components/PresetSelector'
 import { SavingsSummaryBanner } from './components/SavingsSummaryBanner'
-import { ThemeToggle } from './components/ThemeToggle'
 import { compressFile } from './compressors/compressFile'
 import {
   HWP_LEGACY_MESSAGE,
@@ -235,9 +234,6 @@ export default function App() {
       />
 
       <header className="relative mx-auto max-w-5xl px-4 pt-12 pb-8 text-center sm:px-6 sm:pt-16 sm:pb-10">
-        <div className="absolute top-4 right-4 sm:top-6 sm:right-6">
-          <ThemeToggle />
-        </div>
         <div className="mx-auto flex max-w-2xl flex-col items-center">
           <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/80 bg-white/70 px-3 py-1 text-xs font-semibold text-teal-800 shadow-sm backdrop-blur-sm dark:border-slate-600/60 dark:bg-slate-900/70 dark:text-teal-300">
             <Sparkles
