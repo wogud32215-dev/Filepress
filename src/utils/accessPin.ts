@@ -6,7 +6,7 @@ export function configuredAccessPin(): string | null {
   if (!/^\d{4,6}$/.test(raw)) {
     if (import.meta.env.DEV) {
       console.warn(
-        '[File Press] VITE_ACCESS_PIN must be 4–6 digits. Access lock disabled.',
+        '[File Editor] VITE_ACCESS_PIN must be 4–6 digits. Access lock disabled.',
       )
     }
     return null

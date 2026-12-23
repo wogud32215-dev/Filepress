@@ -10,7 +10,7 @@ const tiles = [
   {
     icon: FileStack,
     title: '문서 & PDF',
-    desc: 'XLSX · PPTX · DOCX · HWPX',
+    desc: '압축 · 합치기 · PDF 편집',
     tone: 'from-teal-500/15 to-teal-500/5 text-teal-800',
   },
   {
