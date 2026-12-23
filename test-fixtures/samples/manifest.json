@@ -1,0 +1,42 @@
+[
+  {
+    "name": "01-image-photo.jpg",
+    "bytes": 44376
+  },
+  {
+    "name": "02-image-chart.png",
+    "bytes": 388852
+  },
+  {
+    "name": "03-image-icon.webp",
+    "bytes": 27862
+  },
+  {
+    "name": "04-document-sample.pdf",
+    "bytes": 48543
+  },
+  {
+    "name": "05-office-sample.xlsx",
+    "bytes": 389324
+  },
+  {
+    "name": "06-office-sample.docx",
+    "bytes": 389336
+  },
+  {
+    "name": "07-office-sample.pptx",
+    "bytes": 389330
+  },
+  {
+    "name": "08-document-sample.hwpx",
+    "bytes": 389879
+  },
+  {
+    "name": "09-legacy-not-supported.hwp",
+    "bytes": 4096
+  },
+  {
+    "name": "10-unsupported-sample.txt",
+    "bytes": 83
+  }
+]
